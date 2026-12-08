@@ -1,2 +1,2 @@
 # Portfolio
-My Android Developer Portfolio
+My Developer Portfolio
